@@ -1,0 +1,1152 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F8FBFD;
+}
+main{
+    width:95%;
+    max-width:1400px;
+    margin:auto;
+}
+header {
+    background: #82C4F5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #D8EEF9;
+    padding:10px;
+}
+
+.logo{
+    display:inline-block;
+    width:35%;
+    margin:0;
+    color:#4A9DD8;
+    vertical-align:middle;
+}
+
+nav ul{
+    display:inline-block;
+    width:60%;
+    text-align:right;
+    margin:0;
+    padding:0;
+    vertical-align:middle;
+}
+nav li {
+    display: inline-block;
+}
+
+nav button {
+    padding:18px 22px;
+
+    color:white;
+
+    font-size:16px;
+
+    background:#82C4F5;
+
+    border:none;
+
+    transition:0.3s;
+
+    border-radius:5px;
+
+}
+
+nav button:hover{
+
+background:#6EB4E7;
+
+}
+
+.page {
+    display: none;
+    padding: 20px;
+    
+}
+
+/* Hide hamburger on desktop */
+#hamIcon {
+    display: none;
+}
+
+h2{
+    font-size:40px;
+     text-align:center;
+}
+
+h3{
+    font-size:28px;
+    text-align:center;
+    margin-top:50px;
+}
+
+p{
+    font-size:18px;
+    line-height:1.6;
+}
+/*Page 1 (Main)*/
+.heroImage{
+    width:100%;
+    max-width:1000px;
+    display:block;
+    margin:auto;
+    border-radius:15px;
+    margin-top:25px;
+    margin-bottom:25px;
+}
+
+.heroSection{
+    padding:35px;
+    border-radius:15px;
+    text-align:center;
+}
+.heroSection p{
+
+    width:80%;
+    margin:auto;
+
+}
+.whySection{
+    margin-top:60px;
+}
+
+.whySection img{
+    width:40%;
+    display:inline-block;
+    vertical-align:middle;
+    border-radius:15px;
+}
+
+.whyText{
+    width:55%;
+    display:inline-block;
+    vertical-align:middle;
+    padding-left:30px;
+    text-align:left;
+}
+.whyText h3{
+    text-align:left;
+    margin-top:0;
+}
+.homeCards{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+
+.card{
+
+    width:30%;
+    min-height:180px;
+    display:inline-block;
+    vertical-align:top;
+
+
+    padding:20px;
+    margin:12px;
+
+    background:white;
+
+    border-radius:15px;
+
+    box-shadow:0px 2px 8px lightgray;
+}
+.card:hover{
+
+    background:#D8EEF9;
+
+}
+.factBox{
+
+    background:#D8EEF9;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    text-align:center;
+
+    margin-top:50px;
+
+}
+/*Page 2 - History*/
+
+.historyIntro{
+
+    width:80%;
+
+    margin:20px auto 50px;
+
+    text-align:center;
+
+}
+
+.leftRow{
+    margin:60px 0;
+}
+
+.leftRow img{
+    width:40%;
+    display:inline-block;
+    vertical-align:middle;
+    border-radius:15px;
+}
+
+.leftText{
+    width:55%;
+    display:inline-block;
+    vertical-align:middle;
+    padding-left:30px;
+}
+
+.leftText h3{
+    text-align:left;
+    margin-top:0;
+}
+
+.leftText p{
+    text-align:left;
+}
+
+.rightRow{
+    margin:60px 0;
+    text-align:right;
+}
+
+.rightRow img{
+    width:40%;
+    display:inline-block;
+    vertical-align:middle;
+    border-radius:15px;
+}
+
+.rightText{
+    width:55%;
+    display:inline-block;
+    vertical-align:middle;
+    padding-right:30px;
+    text-align:left;
+}
+
+.rightText h3{
+    text-align:left;
+    margin-top:0;
+}
+
+.rightText p{
+    text-align:left;
+}
+
+.partsIntro{
+
+    width:75%;
+    margin:auto;
+    text-align:center;
+    margin-bottom:40px;
+
+}
+
+.partsGrid{
+
+    text-align:center;
+
+}
+
+.partCard{
+
+    width:30%;
+    min-height:650px;
+    box-sizing:border-box;
+
+    display:inline-block;
+    vertical-align:top;
+
+    margin:12px;
+    padding:20px;
+
+    background:white;
+
+    border-radius:15px;
+
+    box-shadow:0px 2px 8px lightgray;
+
+    transition:0.3s;
+
+}
+
+.partCard:hover{
+
+    background:#D8EEF9;
+
+}
+
+.partCard img{
+
+    width:100%;
+    height:200px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+}
+
+.partCard h3{
+
+    margin-top:20px;
+    margin-bottom:5px;
+
+}
+
+.partCard h4{
+
+    color:#6EB4E7;
+    margin-top:0;
+    margin-bottom:15px;
+
+}
+
+.partCard p{
+
+    text-align:left;
+
+}
+
+/* Page 4 - Build Guide */
+
+
+.guideIntro{
+
+    width:75%;
+    margin:20px auto 50px;
+    text-align:center;
+
+}
+
+.stepCard{
+
+    background:white;
+
+    width:80%;
+
+    margin:40px auto;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0px 2px 8px lightgray;
+
+    text-align:center;
+
+}
+
+.stepCard img{
+
+    width:100%;
+
+    max-width:700px;
+
+    border-radius:12px;
+
+    margin:20px 0;
+
+}
+
+.stepCard p{
+
+    width:90%;
+
+    margin:auto;
+
+}
+
+.tipBox{
+
+    background:#D8EEF9;
+
+    width:80%;
+
+    margin:50px auto;
+
+    padding:25px;
+
+    border-radius:15px;
+
+}
+
+.tipBox h3{
+
+    margin-top:0;
+
+}
+
+.tipBox ul{
+
+    line-height:2;
+
+}
+
+.gameSection{
+
+    width:80%;
+
+    margin:60px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0px 2px 8px lightgray;
+
+    text-align:center;
+
+}
+.quizSection{
+
+    margin-top:60px;
+
+}
+
+.quizIntro{
+
+    width:75%;
+
+    margin:auto;
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.questionBox{
+
+    background:white;
+
+    margin:25px auto;
+
+    padding:20px;
+
+    width:80%;
+
+    border-radius:15px;
+
+    box-shadow:0px 2px 8px lightgray;
+
+}
+
+.questionBox h3{
+
+    margin-top:0;
+
+    text-align:left;
+
+}
+
+.questionBox label{
+
+    display:block;
+
+    margin:12px 0;
+
+    font-size:18px;
+
+}
+
+#submitQuiz{
+
+    display:block;
+
+    margin:40px auto;
+
+    padding:15px 35px;
+
+    font-size:18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#82C4F5;
+
+    color:white;
+
+}
+
+#submitQuiz:hover{
+
+    background:#6EB4E7;
+
+}
+#resetQuiz{
+
+    display:block;
+
+    margin:15px auto;
+
+    padding:15px 35px;
+
+    font-size:18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:lightgray;
+
+    color:black;
+
+}
+
+#resetQuiz:hover{
+
+    background:gray;
+    color:white;
+
+}
+#quizResult{
+
+    text-align:center;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+.caseSprite,
+.pcbSprite,
+.switchSprite,
+.plateSprite,
+.stabSprite,
+.keycapSprite{
+    display:block;
+
+    width:100px;
+    height:100px;
+
+    margin:auto;
+
+    background-repeat:no-repeat;
+
+    border-radius:10px;
+    border:2px solid #D8EEF9;
+
+    background-color:white;
+
+    transition:0.3s;
+}
+.caseTypes div:hover .caseSprite,
+.pcbTypes div:hover .pcbSprite,
+.switchTypes div:hover .switchSprite,
+.plateTypes div:hover .plateSprite,
+.stabTypes div:hover .stabSprite,
+.keycapTypes div:hover .keycapSprite{
+    transform:translateY(-6px);
+    box-shadow:0px 4px 10px lightgray;
+}
+.caseTypes p,
+.pcbTypes p,
+.switchTypes p,
+.plateTypes p,
+.stabTypes p,
+.keycapTypes p{
+    text-align:center;
+    font-size:14px;
+    font-weight:bold;
+    margin-top:8px;
+}
+.caseTypes,
+.switchTypes,
+.plateTypes,
+.stabTypes,
+.keycapTypes,
+.pcbTypes{
+
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.caseTypes div,
+.switchTypes div,
+.plateTypes div,
+.stabTypes div,
+.keycapTypes div,
+.pcbTypes div{
+    
+    width:100px;
+    padding:5px;
+    box-sizing:border-box;
+}
+
+
+.caseTypes{
+    text-align:center;
+}
+
+
+
+.caseTypes p{
+    font-size:14px;
+    text-align:center;
+}
+
+.caseSprite{
+    background-image:url("images/casesprite.png");
+}
+
+.plasticCase{
+    background-position:0 0;
+}
+
+.aluminiumCase{
+    background-position:-100px 0;
+}
+
+.woodenCase{
+    background-position:-200px 0;
+}
+
+.pcbTypes{
+    text-align:center;
+}
+
+
+.pcbTypes p{
+    font-size:14px;
+    text-align:center;
+}
+
+.pcbSprite{
+    background-image:url("images/pcbsprite.png");
+}
+
+.hotSwapPCB{
+    background-position:0 0;
+}
+
+.solderPCB{
+    background-position:-100px;
+}
+
+
+
+.switchTypes{
+    text-align:center;
+}
+
+
+.switchTypes p{
+    font-size:14px;
+    text-align:center;
+}
+
+.switchSprite{
+    background-image:url("images/switchessprite.jpg");
+}
+
+.linearSwitch{
+    background-position:0 0;
+}
+
+.tactileSwitch{
+    background-position:-100px 0;
+}
+
+.clickySwitch{
+    background-position:-200px 0;
+}
+
+.plateTypes{
+    text-align:center;
+}
+
+
+
+.plateTypes p{
+    font-size:14px;
+    text-align:center;
+}
+
+.plateSprite{
+   background-image:url("images/platesprite.png");
+}
+
+.aluminiumPlate{
+    background-position:0 0;
+}
+
+.brassPlate{
+    background-position:-100px 0;
+}
+
+.polyPlate{
+    background-position:-200px 0;
+}
+.stabTypes{
+    text-align:center;
+}
+
+
+
+.stabTypes p{
+    font-size:14px;
+    text-align:center;
+}
+
+.stabSprite{
+    background-image:url("images/stabsprite.png");
+
+}
+
+.plateMount{
+    background-position:0 0;
+}
+
+.pcbMount{
+    background-position:-100px 0;
+}
+
+.screwIn{
+    background-position:-200px 0;
+}
+.keycapTypes{
+    text-align:center;
+}
+
+
+
+.keycapTypes p{
+    font-size:14px;
+    text-align:center;
+}
+
+.keycapSprite{
+    background-image:url("images/keycapsprite.png");
+
+}
+
+.absKeycap{
+    background-position:0 0;
+}
+
+.pbtKeycap{
+    background-position:-100px 0;
+}
+
+.pomKeycap{
+    background-position:-200px 0;
+}
+/* Game*/
+
+#keyboardGame{
+    text-align:center;
+}
+.gameStats{
+    text-align:center;
+    margin:20px 0;
+}
+
+.gameStats p{
+    display:inline-block;
+
+    margin:5px 10px;
+    padding:10px 18px;
+
+    background:#D8EEF9;
+
+    border-radius:8px;
+
+    font-weight:bold;
+}
+
+#gameResult{
+    font-size:24px;
+    font-weight:bold;
+    color:#4A9DD8;
+    min-height:35px;
+}
+#buildArea{
+    width:70%;
+    margin:20px auto;
+    padding:30px;
+    border:3px dashed lightblue;
+    cursor:pointer;
+    position: relative;
+    overflow: hidden;
+}
+#movingPart{
+    position:absolute;
+
+    left:50%;
+    top:-120px;
+
+    transform:translateX(-50%);
+
+    width:30%;
+    max-width:180px;
+    height:auto;
+
+    display:none;
+
+    z-index:2;
+}
+
+#keyboardImage{
+    width:100%;
+    max-width:600px;
+}
+
+#keyboardParts{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin:20px 0;
+}
+
+.partBtn{
+    padding:15px 20px;
+    cursor:pointer;
+}
+
+.partBtn:disabled{
+    opacity:0.4;
+    cursor:not-allowed;
+}
+footer{
+
+    margin-top:60px;
+
+    padding:25px;
+
+    background:#82C4F5;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+.footerText{
+    text-align:left;
+}
+
+.footerQR{
+    text-align:center;
+}
+
+.footerQR p{
+    margin:0 0 8px 0;
+    font-size:14px;
+}
+
+.footerQR img{
+    width:100px;
+    height:auto;
+
+    background:white;
+    padding:5px;
+    border-radius:8px;
+}
+
+.nextPart{
+    background:#82C4F5;
+    color:white;
+    border:3px solid #4A9DD8;
+}
+@keyframes floatKeyboard{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+.keyboardComplete{
+
+    animation:floatKeyboard 2s infinite;
+
+}
+
+
+
+
+/* ---------- Mobile ---------- */
+@media (max-width:800px) {
+
+   nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo{
+    width:auto;
+    font-size:40px;
+}
+
+#hamIcon{
+    display:block;
+
+    width:55px;
+    height:55px;
+
+    padding:0;
+
+    font-size:32px;
+
+    border-radius:8px;
+}
+
+nav ul{
+    display:none;
+    width:100%;
+    margin-top:15px;
+}
+
+nav ul.menuShow{
+    display:block;
+}
+
+nav li{
+    display:block;
+}
+
+nav li button{
+    width:100%;
+}
+
+    /*Page 1*/
+    .card{
+        width:90%;
+        display:block;
+        margin:15px auto;
+    }
+
+    .partCard{
+
+    width:90%;
+    display:block;
+    min-height:auto;
+    margin:20px auto;
+    box-sizing:border-box;
+
+    }
+
+    .guideIntro{
+
+        width:95%;
+
+    }
+    /* Page 2 */
+    .leftRow img,
+    .rightRow img{
+        width:100%;
+        display:block;
+        margin:auto;
+    }
+
+    .leftText,
+    .rightText{
+        width:100%;
+        display:block;
+        padding-left:0;
+        padding-right:0;
+    }
+
+    .leftText h3,
+    .rightText h3{
+        text-align:center;
+    }
+
+    .leftText p,
+    .rightText p{
+        text-align:center;
+    }
+
+    .rightRow{
+        display:flex;
+        flex-direction:column;
+    }
+
+    .rightRow img{
+        order:1;
+    }
+
+    .rightText{
+        order:2;
+    }
+    /* Home Page */
+
+    .heroSection{
+        padding:20px;
+    }
+
+    .heroSection p{
+        width:100%;
+    }
+
+    .whySection img{
+        width:100%;
+        display:block;
+        margin:auto;
+    }
+
+    .whyText{
+        width:100%;
+        display:block;
+        padding-left:0;
+        margin-top:20px;
+    }
+
+    .whyText h3{
+        text-align:center;
+    }
+
+    .whyText ul{
+        padding-left:20px;
+    }
+    .stepCard,
+    .tipBox,
+    .questionBox{
+
+        width:auto;
+
+        margin:20px 10px;
+
+        padding:20px;
+
+        box-sizing:border-box;
+
+}
+    #buildArea{
+
+    width:auto;
+
+    margin:20px 10px;
+
+    padding:15px;
+
+    box-sizing:border-box;
+
+}
+
+    #keyboardImage{
+        width:100%;
+    }
+
+    .partBtn{
+        width:100%;
+    }
+.caseSprite,
+.switchSprite,
+.plateSprite,
+.stabSprite,
+.keycapSprite{
+    width:80px;
+    height:80px;
+    background-size:240px 80px;
+}
+
+.pcbSprite{
+    width:80px;
+    height:80px;
+    background-size:160px 80px;
+}
+.plasticCase{
+    background-position:0 0;
+}
+
+.aluminiumCase{
+    background-position:-80px 0;
+}
+
+.woodenCase{
+    background-position:-160px 0;
+}
+.linearSwitch{
+    background-position:0 0;
+}
+
+.tactileSwitch{
+    background-position:-80px 0;
+}
+
+.clickySwitch{
+    background-position:-160px 0;
+}
+.aluminiumPlate{
+    background-position:0 0;
+}
+
+.brassPlate{
+    background-position:-80px 0;
+}
+
+.polyPlate{
+    background-position:-160px 0;
+}
+.plateMount{
+    background-position:0 0;
+}
+
+.pcbMount{
+    background-position:-80px 0;
+}
+
+.screwIn{
+    background-position:-160px 0;
+}
+.absKeycap{
+    background-position:0 0;
+}
+
+.pbtKeycap{
+    background-position:-80px 0;
+}
+
+.pomKeycap{
+    background-position:-160px 0;
+}
+.hotSwapPCB{
+    background-position:0 0;
+}
+
+.solderPCB{
+    background-position:-80px 0;
+}
+
+/*game*/
+.gameStats p{
+    display:block;
+    width:80%;
+    margin:10px auto;
+    box-sizing:border-box;
+}
+.footerQR{
+    display:none;
+}
+}
+

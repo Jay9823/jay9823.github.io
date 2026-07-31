@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Keyboard Building</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+
+    <nav>
+
+        <h1 class="logo">KeyCraft</h1>
+
+        <button id="hamIcon">&#9776;</button>
+
+        <ul>
+            <li><button id="page1btn">Home</button></li>
+            <li><button id="page2btn">History</button></li>
+            <li><button id="page3btn">Keyboard Parts</button></li>
+            <li><button id="page4btn">Build Guide</button></li>
+            <li><button id="page5btn">Game</button></li>
+        </ul>
+    </nav>
+
+    <main>
+    <!--Page 1 (Home Page)-->
+<section class="page" id="page1">
+    <h2>Welcome to Mechanical Keyboard Building</h2>
+ <section class="heroSection">
+    
+
+    <img src="images/Banner.jpg" alt= "Mechanical Keyboard" class="heroImage">
+
+    <p>
+        Mechanical keyboards have become one of the most popular hobbies among
+        gamers, programmers and enthusiasts. This website introduces the basics
+        of keyboard building, from its history to choosing parts and assembling
+        your own custom keyboard.
+    </p>
+    <h3>What You'll Learn</h3>
+
+    <div class="homeCards">
+
+        <div class="card">
+            <h4>History</h4>
+            <p>Discover how keyboard building became popular.</p>
+        </div>
+
+        <div class="card">
+            <h4>Keyboard Parts</h4>
+            <p>Learn about switches, PCBs, stabilizers and more.</p>
+        </div>
+
+        <div class="card">
+            <h4>Build Guide</h4>
+            <p>Follow a beginner-friendly guide to build your first keyboard.</p>
+        </div>
+
+    </div>
+<section class="whySection">
+
+<img src="images/Cuskeyboard1.jpg" alt="Mechanical Keyboard">
+<div class="whyText">
+    <h3>Why Build a Custom Keyboard?</h3>
+
+    <ul>
+        <li>Better typing experience</li>
+        <li>Personalise colours and keycaps</li>
+        <li>Choose different switch types</li>
+        <li>Upgrade parts anytime</li>
+    </ul>
+</div>
+</section>
+<div class="factBox">
+<h3>Fun Fact</h3>
+
+<p>
+Did you know?<br><br>
+
+A custom mechanical keyboard can contain over
+100 individual components!
+</p>
+
+</div>
+    </section>
+        </section>
+    <!--Page two (History)-->
+        <section class="page" id="page2">
+            <h2>The History of Keyboards</h2>
+
+    <p class="historyIntro">
+        Mechanical keyboards have been around for decades. Originally designed
+        for early computers, they were valued for their durability and satisfying
+        typing experience. Today, they have evolved into a popular hobby where
+        enthusiasts build and customise keyboards to suit their own preferences.
+    </p>
+
+    <section class="leftRow">
+
+        <img src="images/OldKB.jpg" alt="Vintage Mechanical Keyboard">
+
+        <div class="leftText">
+
+            <h3>1970s - The Beginning</h3>
+
+            <p>
+                The history of mechanical keyboards began in the 1970s with early computer terminals such as the IBM Beam Spring keyboard. 
+                These keyboards used individual mechanical switches that provided a precise typing feel and exceptional durability. 
+                Although they were large, heavy and expensive, they established the standard for keyboard quality that enthusiasts still appreciate today.
+            </p>
+
+        </div>
+
+    </section>
+<section class="rightRow">
+
+    <div class="rightText">
+        <h3>2010s - The Rise of Membrane Keyboards</h3>
+
+        <p>
+            During the 1990s and early 2000s, membrane keyboards became the
+            standard choice for homes, schools and offices. They were much
+            cheaper to manufacture than mechanical keyboards, making computers
+            more affordable for everyone.
+        </p>
+
+        <p>
+            Although membrane keyboards were quieter and less expensive, many
+            users felt they lacked the satisfying typing feel and durability of
+            traditional mechanical keyboards.
+        </p>
+    </div>
+
+    <img src="images/MemKB.jpg" alt="Membrane Keyboard">
+
+</section>
+<section class="leftRow">
+
+        <img src="images/Rk61.jpg" alt="Mechanical Keyboard">
+
+        <div class="leftText">
+
+            <h3>2010s - The Mechanical Keyboard Revival</h3>
+
+            <p>
+                During the 2010s, mechanical keyboards experienced a huge comeback. Their
+                popularity grew rapidly among gamers, programmers and content creators who
+                appreciated the improved typing feel, faster response times and longer
+                lifespan compared to membrane keyboards. Manufacturers also introduced
+                different switch types, RGB lighting and custom keycaps, allowing users to
+                personalise their keyboards like never before.
+            </p>
+
+        </div>
+
+    </section>
+<section class="rightRow">
+
+    <div class="rightText">
+        <h3>Today - The Custom Keyboard Community</h3>
+
+        <p>
+            Today, mechanical keyboard building has become a worldwide hobby supported
+            by passionate online communities. Enthusiasts can choose every component,
+            including the case, PCB, switches, stabilizers and keycaps, to create a
+            keyboard that matches their own preferences. From beginner kits to premium
+            custom builds, keyboard building continues to grow as both a creative hobby
+            and a way to improve the typing experience.
+        </p>
+    </div>  
+    <img src="images/custom.jpeg" alt="Custom Mechanical Keyboard">
+
+</section>
+</section>
+<!-- Keyboard parts page-->
+<section class="page" id="page3">
+
+    <h2>Keyboard Parts</h2>
+
+    <p class="partsIntro">
+    Every mechanical keyboard is made up of several important components.
+    Understanding what each part does will help you choose the right parts
+    when building your own custom keyboard.
+    </p>
+<div class="partsGrid">
+<div class="partCard">
+
+<img src="images/case.jpg" alt="Keyboard Case">
+
+<h3>Keyboard Case</h3>
+
+<h4>The Foundation</h4>
+
+<p>
+The keyboard case is the outer shell that holds every component together.
+Cases come in different materials such as plastic, aluminium and acrylic,
+each offering a different look, weight and typing sound.
+</p>
+<div class="caseTypes">
+
+        <div>
+            <span class="caseSprite plasticCase"></span>
+            <p>Plastic</p>
+        </div>
+
+        <div>
+            <span class="caseSprite aluminiumCase"></span>
+            <p>Aluminium</p>
+        </div>
+
+        <div>
+            <span class="caseSprite woodenCase"></span>
+            <p>Wood</p>
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="partCard">
+
+<img src="images/pcb.jpg" alt="Keyboard PCB">
+
+<h3>PCB</h3>
+
+<h4>The Brain</h4>
+
+<p>
+The PCB, or Printed Circuit Board, is the electronic heart of the keyboard.
+It detects every key press and sends the signal to your computer.
+Some PCBs even support hot-swappable switches for easier upgrades.
+</p>
+<div class="pcbTypes">
+
+    <div>
+        <span class="pcbSprite hotSwapPCB"></span>
+        <p>Hot-Swap</p>
+    </div>
+
+    <div>
+        <span class="pcbSprite solderPCB"></span>
+        <p>Solder</p>
+    </div>
+
+</div>
+</div>
+
+<div class="partCard">
+
+<img src="images/switches.jpg" alt="Mechanical Switches">
+
+<h3>Mechanical Switches</h3>
+
+<h4>The Typing Feel</h4>
+
+<p>
+Switches determine how every key feels and sounds when pressed.
+There are three main types: linear, tactile and clicky, each designed for
+different typing and gaming preferences.
+</p>
+<div class="switchTypes">
+
+    <div>
+        <span class="switchSprite linearSwitch"></span>
+        <p>Linear</p>
+    </div>
+
+    <div>
+        <span class="switchSprite tactileSwitch"></span>
+        <p>Tactile</p>
+    </div>
+
+    <div>
+        <span class="switchSprite clickySwitch"></span>
+        <p>Clicky</p>
+    </div>
+
+</div>
+</div>
+
+<div class="partCard">
+
+<img src="images/keycaps.jpg" alt="Keycaps">
+
+<h3>Keycaps</h3>
+
+<h4>The Style</h4>
+
+<p>
+Keycaps are the plastic covers placed on top of each switch.
+They come in different colours, materials and profiles, allowing users
+to customise both the appearance and feel of their keyboard.
+</p>
+<div class="keycapTypes">
+
+    <div>
+        <span class="keycapSprite absKeycap"></span>
+        <p>ABS</p>
+    </div>
+
+    <div>
+        <span class="keycapSprite pbtKeycap"></span>
+        <p>PBT</p>
+    </div>
+
+    <div>
+        <span class="keycapSprite pomKeycap"></span>
+        <p>POM</p>
+    </div>
+
+</div>
+</div>
+
+<div class="partCard">
+
+<img src="images/stab.jpg" alt="Keyboard Stabilizers">
+
+<h3>Stabilizers</h3>
+
+<h4>The Balance</h4>
+
+<p>
+Stabilizers support larger keys such as the spacebar, Enter and Shift keys.
+They reduce wobbling and make these keys feel smoother and more stable
+during typing.
+</p>
+<div class="stabTypes">
+
+    <div>
+        <span class="stabSprite plateMount"></span>
+        <p>Plate Mount</p>
+    </div>
+
+    <div>
+        <span class="stabSprite pcbMount"></span>
+        <p>PCB Mount</p>
+    </div>
+
+    <div>
+        <span class="stabSprite screwIn"></span>
+        <p>Screw-In</p>
+    </div>
+
+</div>
+</div>
+
+<div class="partCard">
+
+<img src="images/plate.jpg" alt="Keyboard Plate">
+
+<h3>Plate</h3>
+
+<h4>The Support</h4>
+
+<p>
+The plate sits between the PCB and switches to hold everything firmly
+in place. Different plate materials can affect both the typing feel
+and the sound of the keyboard.
+</p>
+<div class="plateTypes">
+
+    <div>
+        <span class="plateSprite aluminiumPlate"></span>
+        <p>Aluminium</p>
+    </div>
+
+    <div>
+        <span class="plateSprite brassPlate"></span>
+        <p>Brass</p>
+    </div>
+
+    <div>
+        <span class="plateSprite polyPlate"></span>
+        <p>Polycarbonate</p>
+    </div>
+
+</div>
+</div>
+</div>
+</section>
+  <!-- Page 4 Build Guide -->
+<section class="page" id="page4">
+
+    <h2>Build Your Own Keyboard</h2>
+
+    <p class="guideIntro">
+        Building a mechanical keyboard is easier than you might think.
+        Follow these simple steps to assemble your own custom keyboard.
+    </p>
+
+    <div class="stepCard">
+
+        <h3>Step 1 - Choose Your Keyboard Kit</h3>
+
+        <img src="images/kit.jpg" alt="Keyboard Kit">
+
+        <p>
+            Start by choosing a keyboard layout such as 60%, 65%, 75% or TKL.
+            Beginners should choose a hot-swappable keyboard kit because it
+            allows switches to be installed without soldering.
+        </p>
+
+    </div>
+
+    <div class="stepCard">
+
+        <h3>Step 2 - Install Stabilizers</h3>
+
+        <img src="images/installstab.jpg" alt="Install Stabilizers">
+
+        <p>
+            Install the stabilizers onto the PCB before inserting switches.
+            Stabilizers help larger keys such as the spacebar, Enter and Shift
+            feel smoother when pressed.
+        </p>
+
+    </div>
+
+    <div class="stepCard">
+
+        <h3>Step 3 - Install the Switches</h3>
+
+        <img src="images/installswitch.jpg" alt="Install Switches">
+
+        <p>
+            Insert each switch carefully into the plate and PCB.
+            Make sure every metal pin is straight before pressing it down.
+        </p>
+
+    </div>
+
+    <div class="stepCard">
+
+        <h3>Step 4 - Install the Keycaps</h3>
+
+        <img src="images/installkeycaps.jpg" alt="Install Keycaps">
+
+        <p>
+            Push the keycaps firmly onto each switch.
+            Arrange the keys according to your preferred layout.
+        </p>
+
+    </div>
+
+    <div class="stepCard">
+
+        <h3>Step 5 - Test Your Keyboard</h3>
+
+        <img src="images/test.png" alt="Keyboard Tester">
+
+        <p>
+            Connect your keyboard to a computer and use a keyboard tester
+            to ensure every key is functioning correctly.
+        </p>
+
+    </div>
+
+    <div class="tipBox">
+
+        <h3> Beginner Tips</h3>
+
+        <ul>
+            <li>Choose a hot-swappable keyboard kit.</li>
+            <li>Don't force switches into the PCB.</li>
+            <li>Test your PCB before installing keycaps.</li>
+            <li>Keep a switch puller and keycap puller nearby.</li>
+        </ul>
+
+    </div>
+
+
+
+<section class="quizSection">
+
+<h2>Test Your Knowledge!</h2>
+
+<p class="quizIntro">
+Answer the following questions to see how much you've learned about
+mechanical keyboards.
+</p>
+
+<form id="quizForm">
+
+<!-- Question 1 -->
+
+<div class="questionBox">
+
+<h3>1. What is the brain of a mechanical keyboard?</h3>
+
+<label><input type="radio" name="q1" value="a"> PCB</label><br>
+
+<label><input type="radio" name="q1" value="b"> Plate</label><br>
+
+<label><input type="radio" name="q1" value="c"> Keycaps</label><br>
+
+<label><input type="radio" name="q1" value="d"> Switches</label>
+
+</div>
+
+<!-- Question 2 -->
+
+<div class="questionBox">
+
+<h3>2. Which part keeps larger keys stable?</h3>
+
+<label><input type="radio" name="q2" value="a"> Stabilizers</label><br>
+
+<label><input type="radio" name="q2" value="b"> PCB</label><br>
+
+<label><input type="radio" name="q2" value="c"> Plate</label><br>
+
+<label><input type="radio" name="q2" value="d"> Keycaps</label>
+
+</div>
+
+<!-- Question 3 -->
+
+<div class="questionBox">
+
+<h3>3. Which switch type is usually the quietest?</h3>
+
+<label><input type="radio" name="q3" value="a"> Linear</label><br>
+
+<label><input type="radio" name="q3" value="b"> Clicky</label><br>
+
+<label><input type="radio" name="q3" value="c"> Tactile</label><br>
+
+<label><input type="radio" name="q3" value="d"> Membrane</label>
+
+</div>
+
+<!-- Question 4 -->
+
+<div class="questionBox">
+
+<h3>4. Which keyboard kit is recommended for beginners?</h3>
+
+<label><input type="radio" name="q4" value="a"> Hot-swappable</label><br>
+
+<label><input type="radio" name="q4" value="b"> Soldered</label><br>
+
+<label><input type="radio" name="q4" value="c"> Membrane</label><br>
+
+<label><input type="radio" name="q4" value="d"> Laptop keyboard</label>
+
+</div>
+
+<!-- Question 5 -->
+
+<div class="questionBox">
+
+<h3>5. Mechanical keyboards became popular again during...</h3>
+
+<label><input type="radio" name="q5" value="a"> 1980s</label><br>
+
+<label><input type="radio" name="q5" value="b"> 1990s</label><br>
+
+<label><input type="radio" name="q5" value="c"> 2010s</label><br>
+
+<label><input type="radio" name="q5" value="d"> 2020s</label>
+
+</div>
+
+<button type="button" id="submitQuiz">
+Submit Quiz
+</button>
+<button type="button" id="resetQuiz">
+Try Again
+</button>
+<p id="quizResult"></p>
+
+</form>
+
+</section>
+</section>
+<section class="page" id="page5">
+<h2>Build Your Keyboard</h2>   
+<div id="keyboardGame">
+
+
+<div class="gameStats">
+
+    <p id="gameProgress">Progress: 0 / 6</p>
+
+    <p id="gameTimer">Time: 0 seconds</p>
+
+    <p id="mistakeCount">Mistakes: 0</p>
+
+</div>
+    <div id="buildArea">
+        <img id="movingPart" src="images/case1.png" alt="Keyboard part">
+        <img src="images/keyboard0.png"
+             id="keyboardImage"
+             alt="Empty keyboard build">
+    </div>
+
+    <p id="gameMessage">
+        Select the Case, then click the keyboard area.
+    </p>
+
+    <p id="gameResult"></p>
+
+    <div id="keyboardParts">
+
+        <button class="partBtn">Case</button>
+        <button class="partBtn">PCB</button>
+        <button class="partBtn">Plate</button>
+        <button class="partBtn">Stabilizers</button>
+        <button class="partBtn">Switches</button>
+        <button class="partBtn">Keycaps</button>
+
+    </div>
+
+    <button id="resetGame">Reset Game</button>
+
+</div>
+</section>
+
+    </main>
+<footer>
+
+    <div class="footerText">
+
+        <p>Jay © 2026 Keyboard Building Guide</p>
+
+    </div>
+
+    <div class="footerQR">
+
+        <p>Scan to visit this website on phone</p>
+
+        <img src="images/qrcode.png" alt="QR Code">
+
+    </div>
+
+</footer>
+
+<audio id="spacebarSound" src="audio/spacebar.mp3"></audio>
+</body>
+</html>
